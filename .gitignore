@@ -1,0 +1,16 @@
+train_images/
+test_images/
+gt_masks/
+mvtec_dataset_structure/
+anomaly_maps_*/
+official_results_*/
+*.json
+__pycache__/
+.ipynb_checkpoints/
+*.pth
+*.pt
+.DS_Store
+*.pyc
+*.egg-info/
+dist/
+build/
